@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+  --color-dark-10: #1A1A1A;
+  --color-dark-20: #333333;
+  --color-yellow-55:#FFD11A;
+  --color-dark-08:#141414;
+  --color-grey-50:#7E7E81;
+  --color-grey-20:#98989A;
+  --color-grey-60:#98989A;
+  --color-dark-15:#262626;
+  --color-dark-40:#666666;
+  --font-rubik: "Rubik", sans-serif;
+}
+
+@layer components {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .active-nav-item {
+    @apply border-2 border-dark-20 rounded-lg px-4 py-2 text-white;
+  }
+  .btn{
+    @apply bg-yellow-55 text-dark-10 font-bold rounded-lg px-4 py-2 hover:opacity-90;
+  }
+  .new-border{
+    @apply border-2 border-dark-15;
+  }
+}
+
+    @media (min-width: 768px) {
+      .blog-grid {
+        grid-template-columns: 240px 1fr 140px;
+      }
+    }
